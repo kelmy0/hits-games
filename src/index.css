@@ -21,6 +21,7 @@
   /* Texts and Feedback */
   --color-text-main: #e9e4ef; /* Headings and main texts */
   --color-text-muted: #8e8e93; /* Descriptions, subtitles, and notes */
+  --color-link-active: #2804b9; /* Link press/click */
   --color-feedback-success: #6eff61; /* Green text "economiza 7% / 15% / 35%" on the plans */
   --color-feedback-rating: #ffc107; /* Yellow stars from the testimonials */
 }
