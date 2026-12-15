@@ -1,7 +1,13 @@
-import { CreditCard, Home, Info, Megaphone, Menu, Phone, Trophy } from "lucide-react";
+import { CreditCard, Home, Info, LucideIcon, Megaphone, Menu, Phone, Trophy } from "lucide-react";
 import { useEffect, useState } from "react";
 
-const NAV_ITEMS = [
+interface NavItem {
+  label: string;
+  href: string;
+  icon: LucideIcon;
+}
+
+const NAV_ITEMS: NavItem[] = [
   { label: "inicio", href: "#inicio", icon: Home },
   { label: "sobre", href: "#sobre", icon: Info },
   { label: "beneficios", href: "#beneficios", icon: Trophy },
@@ -11,8 +17,8 @@ const NAV_ITEMS = [
 ];
 
 export default function Navbar() {
-  const [isOpen, setIsOpen] = useState(false);
-  const [isAnimatingIn, setIsAnimatingIn] = useState(false);
+  const [isOpen, setIsOpen] = useState<boolean>(false);
+  const [isAnimatingIn, setIsAnimatingIn] = useState<boolean>(false);
 
   const openMenu = () => {
     setIsOpen(true);
@@ -32,7 +38,7 @@ export default function Navbar() {
 
   useEffect(() => {
     if (!isOpen) return;
-    const handleKeyDown = (event) => {
+    const handleKeyDown = (event: KeyboardEvent) => {
       if (event.key === "Escape") closeMenu();
     };
     window.addEventListener("keydown", handleKeyDown);
