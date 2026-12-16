@@ -5,7 +5,7 @@
   /* 140132 */
   /* Surfaces / Substrates */
   --color-surface-footer: #070011; /* Footer */
-  --color-surface-dark: #1d0145; /* Containers (About section, final CTA), standard plan cards */
+  --color-surface-dark: #1d0145; /* Containers (Hero, About section, final CTA), standard plan cards */
   --color-bg-ends: #140132; /* Ends of the gradient */
   --color-surface-mid: #5d0d57; /* Center of the bodysuit's gradient */
   --color-surface-card: #4a08b2; /* Navbar, game grid box, benefits cards, testimonials, and annual plan */
@@ -28,7 +28,8 @@
 
 html {
   scroll-behavior: smooth;
-  background-color: #140132;
+  scroll-padding-top: 4.4rem;
+  background-color: var(--color-bg-ends);
 }
 
 body {
@@ -37,4 +38,22 @@ body {
   color: #ffffff;
   font-family: var(--font-sans);
   -webkit-font-smoothing: antialiased;
+}
+
+.hero-gradient-desktop {
+  background: linear-gradient(
+    90deg,
+    var(--color-surface-dark) 0%,
+    color-mix(in srgb, var(--color-surface-dark) 50%, transparent) 50%,
+    color-mix(in srgb, var(--color-border-highlight) 50%, transparent) 90%
+  );
+}
+
+.hero-gradient-mobile {
+  background: linear-gradient(
+    180deg,
+    var(--color-surface-dark) 0%,
+    color-mix(in srgb, var(--color-surface-dark) 45%, transparent) 45%,
+    color-mix(in srgb, var(--color-border-highlight) 90%, transparent) 100%
+  );
 }

@@ -1,11 +1,16 @@
+import About from "./components/About";
+import Hero from "./components/Hero";
 import Navbar from "./components/Navbar";
 
 export default function App() {
   return (
-    <>
+    <div className="min-h-screen flex flex-col gap-6 md:gap-[3.33vw]">
       <Navbar />
-      <main>{/* <sections /> */}</main>
+      <main className="flex flex-col gap-6 md:gap-[3.33vw] px-6 md:px-[0.694vw]">
+        <Hero />
+        <About />
+      </main>
       {/* <Footer />  */}
-    </>
+    </div>
   );
 }
