@@ -16,7 +16,8 @@
 
   /* Actions and Highlights (Brand / Accent) */
   --color-brand-primary: #2a09c8; /* Hero section’s primary blue-violet button ("Explore plans") */
-  --color-brand-accent: #fe1ced; /* Pink/magenta for the featured headings ("um único lugar", "Por que assinar...", "Escolha o plano...") and CTA buttons ("Assinar 1 ano", "Assinar agora") */
+  --color-brand-accent: #fe1ced; /* Pink/magenta for the featured headings */
+  --color-brand-accent-dark: #ad16a1; /* Use when needs more contrast */
 
   /* Texts and Feedback */
   --color-text-main: #e9e4ef; /* Headings and main texts */
