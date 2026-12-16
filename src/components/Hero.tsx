@@ -29,7 +29,7 @@ const HERO_COVERS: HeroCover[] = [
 
 export default function Hero() {
   return (
-    <section id="inicio" className="w-full pt-6 pb-10 md:pt-8 md:pb-12">
+    <section id="inicio" className="w-full">
       {/* ==================== MOBILE (< md) ==================== */}
       <div className="relative flex w-full flex-col items-center gap-6 overflow-hidden rounded-2xl bg-surface-dark px-4 py-8 md:hidden">
         <div aria-hidden="true" className="hero-gradient-mobile pointer-events-none absolute inset-0 z-10" />
