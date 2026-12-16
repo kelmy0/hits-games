@@ -58,7 +58,7 @@ const ABOUT_HIGHLIGHTS: AboutHighlight[] = [
 
 export default function About() {
   return (
-    <section id="sobre" className="w-full">
+    <section id="sobre">
       <div
         className="w-full flex flex-col md:flex-row gap-6 md:gap-[3.33vw] 
         justify-center items-center bg-surface-dark rounded-[20px] border-[3px] 
