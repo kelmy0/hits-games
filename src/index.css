@@ -35,7 +35,8 @@ html {
 body {
   min-height: 100vh;
   background: linear-gradient(var(--color-bg-ends) 20%, var(--color-surface-mid) 50%, var(--color-bg-ends) 80%);
-  color: #ffffff;
+  color: var(--color-text-main);
+  background-attachment: fixed;
   font-family: var(--font-sans);
   -webkit-font-smoothing: antialiased;
 }
