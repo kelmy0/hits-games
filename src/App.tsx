@@ -1,6 +1,8 @@
 import About from "./components/About";
+import Benefits from "./components/Benefits";
 import Hero from "./components/Hero";
 import Navbar from "./components/Navbar";
+import Pricing from "./components/Pricing";
 
 export default function App() {
   return (
@@ -9,6 +11,8 @@ export default function App() {
       <main className="flex flex-col gap-6 md:gap-[3.33vw] px-6 md:px-[0.694vw]">
         <Hero />
         <About />
+        <Benefits />
+        <Pricing />
       </main>
       {/* <Footer />  */}
     </div>
