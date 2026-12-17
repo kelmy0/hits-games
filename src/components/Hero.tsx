@@ -40,7 +40,7 @@ export default function Hero() {
             Os maiores sucessos em <span className="text-brand-accent">um único lugar</span>
           </h1>
 
-          <p className="text-sm leading-relaxed text-text-main font-normal">
+          <p className="leading-relaxed text-text-main">
             Jogue mais de 600 títulos — dos indies aclamados aos grandes lançamentos AAA — com 10 novos jogos adicionados todo mês. Tudo em uma única assinatura.
           </p>
         </div>
@@ -57,16 +57,16 @@ export default function Hero() {
         </div>
 
         {/* button + text */}
-        <div className="z-20 flex w-full flex-col items-center gap-4 p-0">
+        <div className="z-20 flex w-full flex-col items-center text-center gap-4 p-0">
           <a
             href="#planos"
-            className="inline-flex w-full items-center justify-center gap-2 rounded-lg bg-brand-primary px-8 py-4 text-sm font-bold text-text-main transition-colors duration-200 hover:bg-surface-card active:bg-bg-ends"
+            className="inline-flex w-full items-center justify-center gap-2 rounded-lg bg-brand-primary px-8 py-4 font-bold text-text-main transition-colors duration-200 hover:bg-surface-card active:bg-bg-ends"
           >
             <span>Explorar planos</span>
-            <ArrowRight className="h-4 w-4" />
+            <ArrowRight className="h-4 w-4" aria-hidden="true" />
           </a>
 
-          <p className="text-base text-text-main font-normal">A partir de R$ 45/mês • 35% de desconto no plano anual</p>
+          <p className="text-base text-text-main">A partir de R$ 45/mês • 35% de desconto no plano anual</p>
         </div>
       </div>
 
@@ -77,11 +77,11 @@ export default function Hero() {
 
         <div className="z-20 flex flex-1 flex-col justify-center gap-[2.78vw] md:min-h-[26.04vw] md:py-[3.33vw]">
           <div className="flex flex-col gap-[1.11vw]">
-            <h1 className="font-bold leading-[1.12] text-text-main text-[clamp(2rem,2.92vw,3.25rem)]">
+            <h1 className="font-bold leading-[1.12] text-text-main text-[clamp(2rem,calc(0.857rem+2.381vw),3rem)]">
               Os maiores sucessos em <span className="text-brand-accent">um único lugar</span>
             </h1>
 
-            <p className="max-w-[34ch] leading-relaxed text-text-main font-normal text-[clamp(0.875rem,1.11vw,1.125rem)]">
+            <p className="max-w-[34ch] leading-relaxed text-text-main font-normal text-[clamp(1rem,calc(0.714rem+0.595vw),1.25rem)]">
               Jogue mais de 600 títulos — dos indies aclamados aos grandes lançamentos AAA — com 10 novos jogos adicionados todo mês. Tudo em uma única assinatura.
             </p>
           </div>
@@ -89,13 +89,13 @@ export default function Hero() {
           <div className="flex flex-col items-start gap-[0.69vw]">
             <a
               href="#planos"
-              className="font-bold inline-flex items-center justify-center gap-2 rounded-lg bg-brand-primary px-[2.22vw] py-[1.11vw] text-[clamp(0.875rem,0.97vw,1rem)] text-text-main transition-colors duration-200 hover:bg-surface-card active:bg-bg-ends"
+              className="font-bold inline-flex items-center justify-center gap-2 rounded-lg bg-brand-primary px-[2.22vw] py-[1.11vw] text-[clamp(1rem,calc(0.714rem+0.595vw),1.25rem)] text-text-main transition-colors duration-200 hover:bg-surface-card active:bg-bg-ends"
             >
               <span>Explorar planos</span>
-              <ArrowRight className="h-4 w-4" />
+              <ArrowRight className="h-4 w-4" aria-hidden="true" />
             </a>
 
-            <p className="text-[clamp(0.75rem,0.83vw,0.875rem)] text-text-main font-normal">A partir de R$ 45/mês • 35% de desconto no plano anual</p>
+            <p className="text-[clamp(1rem,calc(0.857rem+0.298vw),1.125rem)] text-text-main font-normal">A partir de R$ 45/mês • 35% de desconto no plano anual</p>
           </div>
         </div>
 

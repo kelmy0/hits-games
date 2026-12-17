@@ -1,20 +1,6 @@
-import { CreditCard, Home, Info, LucideIcon, Megaphone, Menu, Phone, Trophy } from "lucide-react";
+import { Menu, X } from "lucide-react";
 import { useEffect, useState } from "react";
-
-interface NavItem {
-  label: string;
-  href: string;
-  icon: LucideIcon;
-}
-
-const NAV_ITEMS: NavItem[] = [
-  { label: "inicio", href: "#inicio", icon: Home },
-  { label: "sobre", href: "#sobre", icon: Info },
-  { label: "beneficios", href: "#beneficios", icon: Trophy },
-  { label: "planos", href: "#planos", icon: CreditCard },
-  { label: "depoimentos", href: "#depoimentos", icon: Megaphone },
-  { label: "contato", href: "#contato", icon: Phone },
-];
+import { NAV_ITEMS } from "../data/navigation";
 
 export default function Navbar() {
   const [isOpen, setIsOpen] = useState<boolean>(false);
@@ -48,18 +34,14 @@ export default function Navbar() {
   return (
     <header className="sticky top-0 z-50 bg-surface-card text-text-main">
       <div className="mx-auto flex items-center justify-between px-6 py-4">
-        <a href="#inicio" className="text-lg font-bold tracking-wider uppercase hover:text-text-muted active:text-link-active">
+        <a href="#inicio" className="text-lg font-bold tracking-wider uppercase">
           HITS GAMES
         </a>
 
         {/* Desktop Nav*/}
         <nav aria-label="Navegação principal" className="hidden md:flex items-center gap-6 text-sm">
           {NAV_ITEMS.map((item) => (
-            <a
-              key={item.href}
-              href={item.href}
-              className="text-text-main font-semibold transition-colors duration-200 hover:text-text-muted active:text-link-active"
-            >
+            <a key={item.href} href={item.href} className="font-semibold transition-colors duration-200">
               {item.label}
             </a>
           ))}
@@ -70,9 +52,11 @@ export default function Navbar() {
           type="button"
           onClick={openMenu}
           aria-label="Abrir menu"
+          aria-expanded={isOpen}
+          aria-controls="mobile-menu"
           className="md:hidden rounded-lg border border-text-main/30 p-2 text-text-main transition-colors duration-200 hover:text-text-muted cursor-pointer active:text-link-active"
         >
-          <Menu className="h-5 w-5" />
+          <Menu className="h-5 w-5" aria-hidden="true" />
         </button>
       </div>
 
@@ -85,6 +69,9 @@ export default function Navbar() {
           }`}
         >
           <aside
+            id="mobile-menu"
+            role="dialog"
+            aria-modal="true"
             onClick={(e) => e.stopPropagation()}
             className={`flex h-full w-full max-w-sm flex-col justify-between bg-surface-card p-6 transition-transform duration-300 ease-out ${
               isAnimatingIn ? "translate-x-0" : "translate-x-full"
@@ -99,7 +86,7 @@ export default function Navbar() {
                   aria-label="Fechar menu"
                   className="p-1 text-text-main cursor-pointer transition-colors duration-200 hover:text-text-muted active:text-link-active"
                 >
-                  <Menu className="h-6 w-6" />
+                  <X aria-hidden="true" className="h-8 w-8" />
                 </button>
               </div>
 
@@ -111,17 +98,17 @@ export default function Navbar() {
                       key={item.href}
                       href={item.href}
                       onClick={closeMenu}
-                      className="flex items-center justify-between font-semibold border-b border-text-main/25 py-3 text-lg text-text-main transition-colors duration-200 hover:text-text-muted active:text-link-active"
+                      className="flex items-center justify-between font-semibold border-b border-text-main/25 py-3 text-lg transition-colors duration-200"
                     >
                       <span>{item.label}</span>
-                      <Icon className="h-5 w-5" />
+                      <Icon className="h-5 w-5" aria-hidden="true" />
                     </a>
                   );
                 })}
               </nav>
             </div>
 
-            <p className="border-t border-text-main/30 pt-4 text-center text-xs text-text-main/80">© 2026 Hits Games. Todos os direitos reservados</p>
+            <p className="border-t border-text-main/30 pt-4 text-center text-sm text-text-main">© 2026 Hits Games. Todos os direitos reservados</p>
           </aside>
         </div>
       )}

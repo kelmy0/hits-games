@@ -20,15 +20,27 @@
   --color-brand-accent: #fe1ced; /* Pink/magenta for the featured headings */
   --color-brand-accent-dark: #ad16a1; /* Use when needs more contrast */
 
-  /* Buttons */
-  --color-button-pink: #c317b6; /* CTA button */
-
   /* Texts and Feedback */
   --color-text-main: #e9e4ef; /* Headings and main texts */
   --color-text-muted: #8e8e93; /* Descriptions, subtitles, and notes */
   --color-link-active: #2804b9; /* Link press/click */
   --color-feedback-success: #6eff61; /* Green text "economiza 7% / 15% / 35%" on the plans */
   --color-feedback-rating: #ffc107; /* Yellow stars from the testimonials */
+}
+
+@layer base {
+  :focus-visible {
+    outline: 2px solid var(--color-brand-accent);
+    outline-offset: 2px;
+  }
+
+  a:hover {
+    color: var(--color-brand-accent);
+  }
+
+  a:active {
+    color: var(--color-text-main);
+  }
 }
 
 html {
@@ -44,14 +56,6 @@ body {
   background-attachment: fixed;
   font-family: var(--font-sans);
   -webkit-font-smoothing: antialiased;
-}
-
-a:hover {
-  color: var(--color-text-muted);
-}
-
-a:active {
-  color: var(--color-link-active);
 }
 
 .hero-gradient-desktop {

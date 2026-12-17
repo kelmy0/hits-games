@@ -53,10 +53,12 @@ export default function Benefits() {
       <div className="w-full flex flex-col items-center overflow-hidden gap-4 md:gap-[2.22vw] px-0 md:px-[6.94vw] py-4 md:pt-[5.56vw] md:pb-[2.78vw]">
         {/* Titles */}
         <div className="w-full flex flex-col gap-4 items-center">
-          <h2 className="font-bold leading-[1.15] text-brand-accent text-[clamp(1.5rem,2.5vw,2.5rem)] text-center">Por que assinar o Hits Games?</h2>
-          <h3 className="font-semibold text-text-main text-[clamp(1rem,1.66vw,1.75rem)] text-center">
+          <h2 className="font-bold leading-[1.15] text-brand-accent text-[clamp(1.75rem,calc(0.893rem+1.786vw),2.5rem)] text-center">
+            Por que assinar o Hits Games?
+          </h2>
+          <p className="font-semibold text-text-main text-[clamp(1rem,calc(0.429rem+1.190vw),1.5rem)] text-center">
             Tudo o que você precisa para jogar sem limites, em uma única assinatura.
-          </h3>
+          </p>
         </div>
         {/* Cards */}
         <div className="grid w-full grid-cols-1 gap-4 sm:grid-cols-2 md:grid-cols-3 md:gap-[1.67vw]">
@@ -65,8 +67,8 @@ export default function Benefits() {
               <div className="flex h-24 w-24 items-center justify-center rounded-full bg-text-main md:h-[13.05vw] md:w-[13.05vw]">
                 <Icon aria-hidden="true" strokeWidth={0.5} className="h-20 w-20 text-surface-card md:h-[11vw] md:w-[11vw]" />
               </div>
-              <h3 className="font-semibold leading-snug text-text-main text-[clamp(1.25rem,0.964rem+0.595vw,1.5rem)]">{title}</h3>
-              <p className="text-justify leading-relaxed text-text-main text-[clamp(1rem,0.714rem+0.595vw,1.25rem)]">{description}</p>{" "}
+              <h3 className="font-semibold leading-snug text-text-main text-[clamp(1.25rem,calc(0.964rem+0.595vw),1.5rem)]">{title}</h3>
+              <p className="text-justify leading-relaxed text-text-main text-[clamp(1rem,calc(0.714rem+0.595vw),1.25rem)]">{description}</p>
             </article>
           ))}
         </div>

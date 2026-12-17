@@ -6,7 +6,7 @@ import rdr2Img from "/src/assets/grid/rdr2.webp";
 import gowrImg from "/src/assets/grid/gowr.webp";
 import rcraImg from "/src/assets/grid/rcra.webp";
 import tlou2Img from "/src/assets/grid/tlou2.webp";
-import farCry5Img from "/src/assets/grid/fc3.webp";
+import farCry3Img from "/src/assets/grid/fc3.webp";
 import { ComponentType } from "react";
 import { Flame, Gamepad2, Shield } from "lucide-react";
 
@@ -32,7 +32,7 @@ const ABOUT_COVERS: AboutCover[] = [
   { id: "gowr", src: gowrImg, alt: "God of War Ragnarök" },
   { id: "ratchet-rift-apart", src: rcraImg, alt: "Ratchet & Clank: Em Uma Outra Dimensão" },
   { id: "tlou2", src: tlou2Img, alt: "The Last of Us Part II" },
-  { id: "far-cry-3", src: farCry5Img, alt: "Far Cry 3" },
+  { id: "far-cry-3", src: farCry3Img, alt: "Far Cry 3" },
 ];
 
 const ABOUT_HIGHLIGHTS: AboutHighlight[] = [
@@ -65,7 +65,7 @@ export default function About() {
         border-border-subtle px-4 py-8 md:px-[2.78vw] md:py-[5.56vw]"
       >
         {/* Grid 3x3 */}
-        <div className="w-full flex gap-2.5 justify-center md:justify-start">
+        <div className="w-full flex gap-2.5 justify-center">
           <div className="w-full p-4 rounded-2xl grid grid-cols-3 gap-4 md:gap-[1.11vw] bg-border-subtle">
             {ABOUT_COVERS.map((cover) => (
               <div key={cover.id} className="aspect-square overflow-hidden rounded-2xl bg-surface-dark">
@@ -77,9 +77,11 @@ export default function About() {
 
         {/* Texts and highlight */}
         <div className="w-full flex flex-col gap-4 md:gap-0 justify-items-start md:justify-evenly items-start md:self-stretch">
-          <h2 className="font-bold leading-[1.15] text-text-main text-[clamp(1.5rem,2.5vw,2.5rem)] self-center">Um catálogo gigante sempre à sua disposição.</h2>
+          <h2 className="font-bold leading-[1.15] text-text-main text-[clamp(1.75rem,calc(0.893rem+1.786vw),2.5rem)] self-center">
+            Um catálogo gigante sempre à sua disposição.
+          </h2>
 
-          <p className="leading-relaxed text-text-main text-[clamp(0.875rem,1.04vw,1.5rem)] text-justify">
+          <p className="leading-relaxed text-text-main text-[clamp(1rem,calc(0.714rem+0.595vw),1.25rem)] text-justify">
             O Hits Games nasceu para simplificar a forma como você joga. Com uma assinatura ativa, você garante acesso imediato a uma biblioteca com mais de 600
             jogos que vão desde produções independentes criativas até os maiores títulos AAA do mercado. Todo mês, 10 novos jogos entram no catálogo para você nunca
             ficar sem o que jogar.
@@ -89,7 +91,7 @@ export default function About() {
             {ABOUT_HIGHLIGHTS.map(({ id, icon: Icon, title, description }) => (
               <li key={id} className="flex items-start gap-3 md:gap-[0.83vw] md:self-stretch">
                 <Icon aria-hidden="true" className="mt-0.5 h-5 w-5 shrink-0 text-text-main md:h-[1.39vw] md:w-[1.39vw]" />
-                <p className="leading-snug text-text-main text-[clamp(0.875rem,1.04vw,1.0625rem)]">
+                <p className="leading-snug text-text-main text-[clamp(1rem,calc(0.857rem+0.298vw),1.125rem)]">
                   <span className="font-semibold text-text-main">{title}</span> <span className="text-text-main/90">{description}</span>
                 </p>
               </li>

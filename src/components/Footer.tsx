@@ -1,10 +1,6 @@
 import { Mail, Phone } from "lucide-react";
 import { ReactNode } from "react";
-
-interface NavItem {
-  label: string;
-  href: string;
-}
+import { NAV_ITEMS } from "../data/navigation";
 
 interface SocialItem {
   id: string;
@@ -12,14 +8,6 @@ interface SocialItem {
   href: string;
   icon: ReactNode;
 }
-
-const NAV_ITEMS: NavItem[] = [
-  { label: "inicio", href: "#inicio" },
-  { label: "sobre", href: "#sobre" },
-  { label: "beneficios", href: "#beneficios" },
-  { label: "planos", href: "#planos" },
-  { label: "depoimentos", href: "#depoimentos" },
-];
 
 const SOCIAL_ITEMS: SocialItem[] = [
   {
@@ -78,7 +66,7 @@ export default function Footer() {
         <div className="flex w-full flex-col gap-6 py-4 text-center md:flex-row md:justify-between md:px-[2.22vw] md:py-[1.11vw]">
           {/* Brand (desktop) */}
           <div className="hidden w-full flex-col items-start gap-[0.56vw] text-left md:flex">
-            <a href="#inicio" className="font-bold text-[clamp(1.25rem,calc(0.964rem+0.595vw),1.5rem)] ">
+            <a href="#inicio" className="font-bold text-[clamp(1.25rem,calc(0.964rem+0.595vw),1.5rem)]">
               Hits Games
             </a>
             <p className="text-text-main/90 text-[clamp(1rem,calc(0.857rem+0.298vw),1.125rem)]">Os maiores sucessos em um único lugar.</p>
@@ -88,8 +76,8 @@ export default function Footer() {
           <div className="flex w-full flex-col items-center gap-3 text-center md:gap-[1.11vw]">
             <h2 className="font-bold uppercase tracking-wide text-[clamp(1.25rem,calc(0.964rem+0.595vw),1.5rem)]">Navegação</h2>
             <nav aria-label="Navegação do rodapé" className="flex flex-col gap-3 md:gap-[1.11vw]">
-              {NAV_ITEMS.map((item) => (
-                <a key={item.href} href={item.href} className="capitalize underline text-[clamp(1rem,calc(0.857rem+0.298vw),1.25rem)] ">
+              {NAV_ITEMS.filter((item) => item.href !== "#contato").map((item) => (
+                <a key={item.href} href={item.href} className="capitalize underline text-[clamp(1rem,calc(0.857rem+0.298vw),1.25rem)]">
                   {item.label}
                 </a>
               ))}
@@ -102,14 +90,14 @@ export default function Footer() {
             <div className="flex flex-col items-center gap-3 text-center md:gap-[1.11vw]">
               <div className="flex items-center gap-3">
                 <Mail aria-hidden="true" className="h-4 w-4 shrink-0 text-text-main md:h-5 md:w-5" />
-                <a href="mailto:contato@hitsgames.com.br" className="underline text-[clamp(1rem,calc(0.857rem+0.298vw),1.25rem)] ">
+                <a href="mailto:contato@hitsgames.com.br" className="underline text-[clamp(1rem,calc(0.857rem+0.298vw),1.25rem)]">
                   contato@hitsgames.com.br
                 </a>
               </div>
 
               <div className="flex items-center gap-3">
                 <Phone aria-hidden="true" className="h-4 w-4 shrink-0 text-text-main md:h-5 md:w-5" />
-                <a href="tel:+5548123457432" className="underline text-[clamp(1rem,calc(0.857rem+0.298vw),1.25rem)] ">
+                <a href="tel:+5548123457432" className="underline text-[clamp(1rem,calc(0.857rem+0.298vw),1.25rem)]">
                   +55 48 123457432
                 </a>
               </div>
