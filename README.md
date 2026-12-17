@@ -6,7 +6,7 @@ Landing page responsiva e acessível do **Hits Games**, um serviço de assinatur
 
 - **Repositório:** `https://github.com/kelmy0/hits-games`
 - **Design no Figma:** `https://www.figma.com/design/zx7PWUoAFXVQPQrZly1IWE/hits-games?node-id=0-1&t=CEjM06vLZmFR5iMJ-1`
-- **Deploy / Produção:** _(em breve)_
+- **Deploy / Produção:** `https://hits-games-sable.vercel.app/`
 
 ## Tecnologias e Ferramentas
 
