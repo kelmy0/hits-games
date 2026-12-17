@@ -47,7 +47,7 @@ export default function Hero() {
 
         {/* grid */}
         <div className="relative z-0 flex w-full items-center justify-center overflow-hidden rounded-xl p-0 h-[72vw] max-h-72.5">
-          <div className="mx-auto grid h-[87.06vw] w-[87.06vw] rotate-15 max-h-87.5 max-w-87.5 shrink-0 grid-cols-3 gap-4 p-0">
+          <div className="mx-auto grid h-[87.06vw] w-[87.06vw] rotate-15 max-h-87.5 max-w-87.5 shrink-0 grid-cols-3 grid-rows-3 gap-4 p-0">
             {HERO_COVERS.map((cover) => (
               <div key={cover.id} className="overflow-hidden rounded-xl bg-surface-card">
                 <img src={cover.src} alt={cover.alt} loading="eager" decoding="async" className="h-full w-full object-cover" />
@@ -108,7 +108,7 @@ export default function Hero() {
           />
 
           {/* Grid */}
-          <div className="absolute left-0 top-1/2 z-10 grid h-[41.67vw] w-[41.67vw] translate-y-[-56%] rotate-15 grid-cols-3 gap-[1.11vw] p-0 opacity-50">
+          <div className="absolute left-0 top-1/2 z-10 grid h-[41.67vw] w-[41.67vw] translate-y-[-56%] rotate-15 grid-cols-3 grid-rows-3 gap-[1.11vw] p-0 opacity-50">
             {HERO_COVERS.map((cover) => (
               <div key={cover.id} className="overflow-hidden rounded-xl bg-surface-card">
                 <img src={cover.src} alt={cover.alt} loading="eager" decoding="async" className="h-full w-full object-cover" />

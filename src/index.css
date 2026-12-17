@@ -1,7 +1,27 @@
 @import "tailwindcss";
 
+@font-face {
+  font-family: "Inter Fallback";
+  font-weight: 100 599;
+  src: local("Arial"), local("ArialMT"), local("Liberation Sans");
+  size-adjust: 105%;
+  ascent-override: 90%;
+  descent-override: 22%;
+  line-gap-override: 0%;
+}
+
+@font-face {
+  font-family: "Inter Fallback";
+  font-weight: 600 900;
+  src: local("Arial Bold"), local("Arial-BoldMT"), local("Liberation Sans Bold");
+  size-adjust: 104%;
+  ascent-override: 93%;
+  descent-override: 23%;
+  line-gap-override: 0%;
+}
+
 @theme {
-  --font-sans: "Inter Variable", sans-serif;
+  --font-sans: "Inter Variable", "Inter Fallback", sans-serif;
   /* 140132 */
   /* Surfaces / Substrates */
   --color-surface-footer: #070011; /* Footer */
