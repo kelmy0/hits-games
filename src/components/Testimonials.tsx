@@ -43,10 +43,10 @@ export default function Testimonials() {
       <div className="w-full flex flex-col md:px-[1.39vw] md:pt-[2.78vw] md:pb-[5.56vw] gap-4 md:gap-[1.11vw] py-8 overflow-hidden">
         {/* Titles */}
         <div className="w-full flex flex-col gap-3 md:gap-[0.83vw] text-center">
-          <h2 className="font-bold leading-[1.15] text-brand-accent text-[clamp(1.75rem,2.5vw,2.5rem)]">O que dizem nossos jogadores</h2>
-          <h3 className="font-semibold leading-relaxed text-text-main text-[clamp(1.125rem,1.66vw,1.5rem)]">
+          <h2 className="font-bold leading-[1.15] text-brand-accent text-[clamp(1.75rem,calc(0.893rem+1.786vw),2.5rem)]">O que dizem nossos jogadores</h2>
+          <p className="font-semibold leading-relaxed text-text-main text-[clamp(1rem,calc(0.429rem+1.190vw),1.5rem)]">
             Veja como quem já assina aproveita o catálogo e os lançamentos todos os meses.
-          </h3>
+          </p>
         </div>
 
         {/* Testimonials */}
@@ -63,7 +63,7 @@ export default function Testimonials() {
               />
 
               {/* Name*/}
-              <p className="font-bold leading-snug text-text-main text-[clamp(1rem,1.25vw,1.25rem)]">{name}</p>
+              <p className="font-bold leading-snug text-text-main text-[clamp(1rem,calc(0.714rem+0.595vw),1.25rem)]">{name}</p>
 
               {/* Stars */}
               <div role="img" aria-label={`${rating} de 5 estrelas`} className="flex items-center justify-center gap-1 md:gap-[0.28vw]">
@@ -73,7 +73,9 @@ export default function Testimonials() {
               </div>
 
               {/* Testimonial */}
-              <blockquote className="w-full font-normal leading-relaxed text-justify text-text-main text-[clamp(1rem,1.25vw,1.25rem)]">{quote}</blockquote>
+              <blockquote className="w-full font-normal leading-relaxed text-justify text-text-main text-[clamp(1rem,calc(0.857rem+0.298vw),1.125rem)]">
+                {quote}
+              </blockquote>
             </article>
           ))}
         </div>
