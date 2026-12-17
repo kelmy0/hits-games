@@ -1,20 +1,6 @@
-import haloInfiniteImg from "/src/assets/grid/hi.webp";
-import tlou1Img from "/src/assets/grid/tlou1.webp";
-import un4Img from "/src/assets/grid/un4.webp";
-import fh6Img from "/src/assets/grid/fh6.webp";
-import rdr2Img from "/src/assets/grid/rdr2.webp";
-import gowrImg from "/src/assets/grid/gowr.webp";
-import rcraImg from "/src/assets/grid/rcra.webp";
-import tlou2Img from "/src/assets/grid/tlou2.webp";
-import farCry3Img from "/src/assets/grid/fc3.webp";
 import { ComponentType } from "react";
 import { Flame, Gamepad2, Shield } from "lucide-react";
-
-interface AboutCover {
-  id: string;
-  src: string;
-  alt: string;
-}
+import { cover } from "../assets/convers";
 
 interface AboutHighlight {
   id: string;
@@ -23,16 +9,16 @@ interface AboutHighlight {
   description: string;
 }
 
-const ABOUT_COVERS: AboutCover[] = [
-  { id: "halo-infinite", src: haloInfiniteImg, alt: "Halo Infinite" },
-  { id: "tlou1", src: tlou1Img, alt: "The Last of Us Part I" },
-  { id: "un4", src: un4Img, alt: "Uncharted 4: A Thief's End" },
-  { id: "fh6", src: fh6Img, alt: "Forza Horizon 6" },
-  { id: "rdr2", src: rdr2Img, alt: "Red Dead Redemption II" },
-  { id: "gowr", src: gowrImg, alt: "God of War Ragnarök" },
-  { id: "ratchet-rift-apart", src: rcraImg, alt: "Ratchet & Clank: Em Uma Outra Dimensão" },
-  { id: "tlou2", src: tlou2Img, alt: "The Last of Us Part II" },
-  { id: "far-cry-3", src: farCry3Img, alt: "Far Cry 3" },
+const ABOUT_COVERS = [
+  cover("hi", "Halo Infinite"),
+  cover("tlou1", "The Last of Us Part I"),
+  cover("un4", "Uncharted 4: A Thief's End"),
+  cover("fh6", "Forza Horizon 6"),
+  cover("rdr2", "Red Dead Redemption II"),
+  cover("gowr", "God of War Ragnarök"),
+  cover("rcra", "Ratchet & Clank: Em Uma Outra Dimensão"),
+  cover("tlou2", "The Last of Us Part II"),
+  cover("fc3", "Far Cry 3"),
 ];
 
 const ABOUT_HIGHLIGHTS: AboutHighlight[] = [
@@ -69,7 +55,15 @@ export default function About() {
           <div className="w-full p-4 rounded-2xl grid grid-cols-3 gap-4 md:gap-[1.11vw] bg-border-subtle">
             {ABOUT_COVERS.map((cover) => (
               <div key={cover.id} className="aspect-square overflow-hidden rounded-2xl bg-surface-dark">
-                <img src={cover.src} alt={cover.alt} loading="lazy" decoding="async" className="h-full w-full object-cover" />
+                <img
+                  src={cover.src}
+                  srcSet={cover.srcSet}
+                  sizes="(min-width: 768px) 200px, 82px"
+                  alt={cover.alt}
+                  loading="lazy"
+                  decoding="async"
+                  className="h-full w-full object-cover"
+                />
               </div>
             ))}
           </div>
