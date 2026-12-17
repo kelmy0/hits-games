@@ -3,6 +3,7 @@ import Benefits from "./components/Benefits";
 import Hero from "./components/Hero";
 import Navbar from "./components/Navbar";
 import Pricing from "./components/Pricing";
+import Testimonials from "./components/Testimonials";
 
 export default function App() {
   return (
@@ -13,6 +14,7 @@ export default function App() {
         <About />
         <Benefits />
         <Pricing />
+        <Testimonials />
       </main>
       {/* <Footer />  */}
     </div>
