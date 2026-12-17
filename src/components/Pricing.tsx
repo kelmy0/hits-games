@@ -72,7 +72,7 @@ export default function Pricing() {
             <article
               key={plan.id}
               className={`flex flex-col justify-between gap-4 rounded-lg border-3 p-6 md:gap-[1.11vw] md:p-[1.67vw] ${
-                plan.featured ? "border-border-highlight bg-surface-card" : "border-border-subtle bg-surface-dark"
+                plan.featured ? "border-border-highlight bg-surface-card" : "border-border-subtle bg-surface-darker"
               }`}
             >
               <div className="flex flex-col gap-4 md:gap-[1.11vw]">

@@ -1,8 +1,11 @@
 import About from "./components/About";
 import Benefits from "./components/Benefits";
+import Cta from "./components/Cta";
+import Footer from "./components/Footer";
 import Hero from "./components/Hero";
 import Navbar from "./components/Navbar";
 import Pricing from "./components/Pricing";
+import Testimonials from "./components/Testimonials";
 
 export default function App() {
   return (
@@ -13,8 +16,10 @@ export default function App() {
         <About />
         <Benefits />
         <Pricing />
+        <Testimonials />
+        <Cta />
       </main>
-      {/* <Footer />  */}
+      <Footer />
     </div>
   );
 }

@@ -5,7 +5,8 @@
   /* 140132 */
   /* Surfaces / Substrates */
   --color-surface-footer: #070011; /* Footer */
-  --color-surface-dark: #1d0145; /* Containers (Hero, About section, final CTA), standard plan cards */
+  --color-surface-dark: #1d0145; /* Containers (Hero, About section)*/
+  --color-surface-darker: #110043; /* final CTA and standard plan cards */
   --color-bg-ends: #140132; /* Ends of the gradient */
   --color-surface-mid: #5d0d57; /* Center of the bodysuit's gradient */
   --color-surface-card: #4a08b2; /* Navbar, game grid box, benefits cards, testimonials, and annual plan */
@@ -18,6 +19,9 @@
   --color-brand-primary: #2a09c8; /* Hero section’s primary blue-violet button ("Explore plans") */
   --color-brand-accent: #fe1ced; /* Pink/magenta for the featured headings */
   --color-brand-accent-dark: #ad16a1; /* Use when needs more contrast */
+
+  /* Buttons */
+  --color-button-pink: #c317b6; /* CTA button */
 
   /* Texts and Feedback */
   --color-text-main: #e9e4ef; /* Headings and main texts */
@@ -40,6 +44,14 @@ body {
   background-attachment: fixed;
   font-family: var(--font-sans);
   -webkit-font-smoothing: antialiased;
+}
+
+a:hover {
+  color: var(--color-text-muted);
+}
+
+a:active {
+  color: var(--color-link-active);
 }
 
 .hero-gradient-desktop {
