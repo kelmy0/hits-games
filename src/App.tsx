@@ -1,6 +1,7 @@
 import About from "./components/About";
 import Benefits from "./components/Benefits";
 import Cta from "./components/Cta";
+import Footer from "./components/Footer";
 import Hero from "./components/Hero";
 import Navbar from "./components/Navbar";
 import Pricing from "./components/Pricing";
@@ -18,7 +19,7 @@ export default function App() {
         <Testimonials />
         <Cta />
       </main>
-      {/* <Footer />  */}
+      <Footer />
     </div>
   );
 }
